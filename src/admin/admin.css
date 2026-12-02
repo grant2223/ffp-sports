@@ -74,8 +74,8 @@
 @media (max-width:900px){.adm .cols,.adm .grid2{grid-template-columns:1fr}.adm .grid3,.adm .grid4{grid-template-columns:1fr 1fr}.adm .topin{padding:0 14px;gap:14px}.adm .page{padding:20px 14px 80px}.adm .who{display:none}.adm .tablewrap{overflow-x:auto}}
 @media print{.adm .top,.adm .fullbar,.adm .noprint{display:none!important}.adm,.adm .full{background:#ffffff;position:static}}
 .adm .doc table{border-radius:0;overflow:visible;background:transparent}
-.adm .doc th{background:#14181f;color:#ffffff;border-bottom:0;padding:8px 10px;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.adm .doc td{padding:10px;border-bottom:1px solid #e3e6eb;vertical-align:top}
+.adm .doc th{background:#14181f;color:#ffffff;border-bottom:0;padding:8px 10px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.adm .doc td{padding:14px 10px;border-bottom:1px solid #e3e6eb;vertical-align:top}
 .adm .doc .line{display:flex;border-bottom:0;padding:4px 0 0;margin-top:34px;border-top:1px solid #14181f}
 .adm input[type=number]{-moz-appearance:textfield;font-variant-numeric:tabular-nums}
 .adm input[type=number]::-webkit-inner-spin-button,.adm input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}

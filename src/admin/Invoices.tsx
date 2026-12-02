@@ -115,8 +115,8 @@ export function InvoiceDoc({ v, lines, total, S }: { v: Row; lines: QLine[]; tot
   const showDays = lines.some((l) => (l.days || 1) > 1);
   const paid = Number(v.paid) || 0, due = Math.max(0, total - paid);
   const terms = [...(v.terms || []).filter((t: string) => t.trim()),
-    `Payment in full by ${fdd(v.due_date)}, by bank transfer.`, `Please use ${v.number} as the payment reference.`,
-    ...(v.quote_number ? [`Issued against quotation ${v.quote_number}.`] : []), "Prices are in UAE Dirhams."];
+    `Pay in full by bank transfer by ${fdd(v.due_date)}, using ${v.number} as the reference.`,
+    ...(v.quote_number ? [`Issued against quotation ${v.quote_number}.`] : [])];
   return (
     <div className="doc">
       <div className="lh"><img src="/img/logo.png" alt="FFP" /><div className="co"><b>{S.public_company || "FIND FIT PEOPLE L.L.C-FZ"}</b>FFP Sports<br />Dubai, United Arab Emirates<br />ffpsports.com</div></div>
